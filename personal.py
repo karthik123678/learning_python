@@ -1,0 +1,11 @@
+name = input("enter the name:")
+place = input("enter the place:")
+role = input("enter the role:")
+interest = input("enter the interest:")
+
+print("\n---Personal Introduction---")
+print("My name is",name)
+print("I am from",place)
+print("I want to become",role)
+print("I an interested",interest)
+print("Thank you")
